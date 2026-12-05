@@ -45,4 +45,4 @@
 * **Launch App:** [utilanto.com](https://utilanto.com)
 * **Feature Requests & Bug Reports:** [utilanto.com/contact](https://utilanto.com/contact)
 * **Privacy Architecture:** [utilanto.com/privacy-policy](https://utilanto.com/privacy-policy)
-* **Yoo til:** built it tool for report and  requesting tools.
+* **Yoo til:** built in tool for report and  requesting tools.
