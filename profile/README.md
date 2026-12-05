@@ -21,6 +21,7 @@
 **Utilanto** is a growing suite of lightweight, browser-based utilities built to eliminate friction—from image optimization and text transformations to financial and date calculations. Every tool runs locally in your browser using native Web APIs, meaning **your files and inputs never leave your device**.
 
 ### Why Utilanto?
+
 * **Zero Server Uploads:** Files and text are processed directly in local browser memory (HTML5 Canvas & client-side JavaScript).
 * **Instant & Lightweight:** Built as static edge-cached pages for near-instant load times with zero bloat.
 * **No Account Required:** Open any utility and start working immediately—no sign-ups, paywalls, or tracking cookies.
@@ -44,3 +45,4 @@
 * **Launch App:** [utilanto.com](https://utilanto.com)
 * **Feature Requests & Bug Reports:** [utilanto.com/contact](https://utilanto.com/contact)
 * **Privacy Architecture:** [utilanto.com/privacy-policy](https://utilanto.com/privacy-policy)
+* **Yoo til:** built it tool for report and  requesting tools.
